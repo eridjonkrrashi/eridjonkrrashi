@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hero.svg" alt="Eridjon Krrashi. Animated night scene: a lighthouse connects Linux, Python, Docker, AWS, Kubernetes, Prometheus and Grafana while small robots look after the servers." width="100%">
+  <img src="./hero.svg" alt="Eridjon Krrashi. Animated night scene: a lighthouse connects Linux, Python, Docker, AWS, Kubernetes, Prometheus and Grafana while Lumi the robot welcomes you and small robots look after the servers." width="100%">
 </p>
 
 <p align="center">
@@ -12,23 +12,45 @@
   <a href="https://youtu.be/lXCiAZh3QTA"><img src="https://img.shields.io/badge/YouTube-Watch_my_demo-c4302b?style=for-the-badge" alt="Demo video"></a>
 </p>
 
+## Ask Lumi
+
+<details>
+<summary><b>What does Eridjon do?</b></summary>
+<br>
+He monitors Linux servers, tracks down what broke and why, and builds tools with Python, .NET, AWS and Kubernetes.
+</details>
+
+<details>
+<summary><b>Is he available?</b></summary>
+<br>
+Yes, right away. He's looking for IT support, NOC, Linux and junior DevOps roles, remote or in Albania. <a href="mailto:eridjonkrrashi84@gmail.com">Write to him</a>.
+</details>
+
+<details>
+<summary><b>I only have two minutes. What should I look at?</b></summary>
+<br>
+<a href="https://youtu.be/lXCiAZh3QTA">The Resilience Board demo</a>. Watch a pod get killed and the cluster heal itself.
+</details>
+
 ## Featured projects
 
 ### [Resilience Board](https://github.com/eridjonkrrashi/resilience-board)
 
 **It breaks a Kubernetes cluster on purpose, then measures how fast it heals.**
 
-<a href="https://youtu.be/lXCiAZh3QTA"><img src="https://raw.githubusercontent.com/eridjonkrrashi/resilience-board/main/docs/images/resilience-board-dashboard.png" alt="Resilience Board dashboard" width="100%"></a>
+<a href="https://youtu.be/lXCiAZh3QTA"><img src="./heal.svg" alt="Animation: a pod goes down, a robot replaces it and the cluster recovers" width="100%"></a>
 
 - Injects pod failures, tracks the replacement pods and records recovery time
 - Exposes Prometheus metrics through a FastAPI service
 - Was deployed on AWS EC2 with k3s, ECR and IAM-based image pulls
 
-`Python` `FastAPI` `Kubernetes` `AWS` `Prometheus` · [Watch the demo](https://youtu.be/lXCiAZh3QTA) · [Code](https://github.com/eridjonkrrashi/resilience-board)
+`Python` `FastAPI` `Kubernetes` `AWS` `Prometheus` · [Watch the demo](https://youtu.be/lXCiAZh3QTA) · [Dashboard screenshot](https://github.com/eridjonkrrashi/resilience-board/blob/main/docs/images/resilience-board-dashboard.png) · [Code](https://github.com/eridjonkrrashi/resilience-board)
 
 ### [DevLaunch IDP](https://github.com/eridjonkrrashi/devlaunch-idp)
 
 **A self-service portal where teams deploy apps to Kubernetes without touching YAML.**
+
+<img src="./deploy.svg" alt="Animation: from a short spec to a running app in four steps" width="100%">
 
 [![CI](https://github.com/eridjonkrrashi/devlaunch-idp/actions/workflows/ci.yml/badge.svg)](https://github.com/eridjonkrrashi/devlaunch-idp/actions/workflows/ci.yml)
 

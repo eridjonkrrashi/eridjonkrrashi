@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hero.svg" alt="Eridjon Krrashi. Animated night scene: a lighthouse connects Linux, Python, Docker, AWS, Kubernetes, Prometheus and Grafana while Lumi the robot welcomes you and small robots look after the servers." width="100%">
+  <img src="./hero.svg" alt="Eridjon Krrashi. Animated night scene: a lighthouse connects Linux, Python, Docker, AWS, Kubernetes, Prometheus and Grafana while Hermes the winged robot welcomes you and small robots look after the servers." width="100%">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
   <a href="https://youtu.be/lXCiAZh3QTA"><img src="https://img.shields.io/badge/YouTube-Watch_my_demo-c4302b?style=for-the-badge" alt="Demo video"></a>
 </p>
 
-## Ask Lumi
+## Ask Hermes
 
 <details>
 <summary><b>What does Eridjon do?</b></summary>
@@ -38,7 +38,7 @@ Yes, right away. He's looking for IT support, NOC, Linux and junior DevOps roles
 
 **It breaks a Kubernetes cluster on purpose, then measures how fast it heals.**
 
-<a href="https://youtu.be/lXCiAZh3QTA"><img src="./heal.svg" alt="Animation: a pod goes down, a robot replaces it and the cluster recovers" width="100%"></a>
+<a href="https://youtu.be/lXCiAZh3QTA"><img src="./heal.svg" alt="Animation: a pod goes down, Hermes replaces it and the cluster recovers" width="100%"></a>
 
 - Injects pod failures, tracks the replacement pods and records recovery time
 - Exposes Prometheus metrics through a FastAPI service

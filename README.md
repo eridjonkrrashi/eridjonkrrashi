@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1722196798537-3dec69228f54?w=1600&h=640&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.4&q=80&fm=jpg" alt="A lighthouse sending beams of light across the night sky" width="100%">
+  <img src="./hero.svg" alt="Eridjon Krrashi. Animated night scene: a lighthouse connects Linux, Python, Docker, AWS, Kubernetes, Prometheus and Grafana while small robots look after the servers." width="100%">
 </p>
-
-<p align="center"><i>Keeping the lights on, one server at a time.</i></p>
 
 <p align="center">
   <img src="./welcome.svg" alt="Welcome. Eridjon Krrashi, IT Operations and Backend Engineer. Open to work: IT support, NOC, Linux, junior DevOps." width="100%">

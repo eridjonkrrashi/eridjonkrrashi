@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1777785113504-bcfa8171bdf0?w=1600&h=420&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.42&q=80&fm=jpg" alt="Billboard with a pointing hand and the words: Agents. At your command." width="100%">
+  <img src="https://images.unsplash.com/photo-1722196798537-3dec69228f54?w=1600&h=640&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.4&q=80&fm=jpg" alt="A lighthouse sending beams of light across the night sky" width="100%">
 </p>
+
+<p align="center"><i>Keeping the lights on, one server at a time.</i></p>
 
 <p align="center">
   <img src="./welcome.svg" alt="Welcome. Eridjon Krrashi, IT Operations and Backend Engineer. Open to work: IT support, NOC, Linux, junior DevOps." width="100%">
@@ -86,4 +88,4 @@ They were the same server, monitored twice under two host names.
 
 <p align="center">Have a server that misbehaves or a role that fits? <a href="mailto:eridjonkrrashi84@gmail.com"><b>Write to me.</b></a></p>
 
-<sub>Banner photo: Igor Shalyminov on Unsplash</sub>
+<sub>Lighthouse photo: <a href="https://unsplash.com/photos/a-bright-light-shines-brightly-in-the-night-sky-29TzUQFI39o">Luca Severin on Unsplash</a></sub>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1777785113504-bcfa8171bdf0?rect=0,405,2400,600&w=1600&q=80&fm=jpg" alt="Billboard at night reading: Agents. At your command." width="100%">
+  <img src="https://images.unsplash.com/photo-1777785113504-bcfa8171bdf0?w=1600&h=420&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.42&q=80&fm=jpg" alt="Billboard with a pointing hand and the words: Agents. At your command." width="100%">
 </p>
 
 <p align="center">
